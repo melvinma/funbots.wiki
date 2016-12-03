@@ -1,1 +1,19 @@
-Welcome to the funbots wiki!
+Funbots is just for fun.  It is designed as a middle school science / engineering faire project. 
+
+### Grand rules
+ * No real names in the repository or wiki! Use only GitHub names.
+ * No personal information (name, address, userid, passwords etc) in the repository or wiki
+
+### Funbots Overview 
+Initially, funbots is designed as a Baymax (from Big Hero 6 movie) character that could,
+ * take picture of a person
+ * depend on the emotion of the person, say something to this person
+ * move an arm to deliver items to the person if needed
+
+### Technologies Used
+ * Raspberry Pie + Camera + Button + speaker + (potentially) microphone  + (potentially) infra-red sensors
+ * Raspbian OS
+ * Python 3
+ * Google Web Services (Vision and potentially Speech Recognition)
+
+
