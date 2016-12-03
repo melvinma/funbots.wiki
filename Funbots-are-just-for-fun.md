@@ -10,4 +10,9 @@ Initially, funbots is designed as a Baymax (from Big Hero 6 movie) character tha
  * depend on the emotion of the person, say something to this person
  * move an arm to deliver items to the person if needed
 
+### Technologies Used
+ * Raspberry Pie + Camera + Button + speaker + (potentially) microphone  + (potentially) infra-red sensors
+ * Raspbian OS
+ * Python 3
+ * Google Web Services (Vision and potentially Speech Recognition)
 
