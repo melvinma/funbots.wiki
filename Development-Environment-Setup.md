@@ -30,7 +30,9 @@ You should be able to simply use the following commands (there are many more if 
 
 > git push orgin master ## push the changes to the GitHub, now your friends could see them
 
-### Install PyDev
-Install Python development environment using [this link](http://www.pydev.org/manual_101_install.html)
+### Install Python Editor (IDE): Atom
+[Here](https://www.youtube.com/watch?v=uve1tjVIQ6c) is a good video about the installation. Just install Atom, enable autosave, then install atom-runner package. For mac, we need to do this one additional step in the configuration:
 
-After this installation, you should be able to start development.
+>   runner:
+>     python: "/usr/local/bin/python3" 
+ 
