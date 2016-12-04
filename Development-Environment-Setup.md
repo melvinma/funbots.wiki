@@ -3,8 +3,11 @@ GitHub is the source code repository for us. When we create a piece of code, we 
 
 Git is the software utility GitHub (and many other repositories) uses. Use [this link](https://git-scm.com/downloads) to download and install git.
 
-After installed git, you should be able to run the commandline
+After installed git, you should be able to run the command line
 
 > $ git version
 
 > git version 2.9.3 (Apple Git-75)
+
+Now you could download the funbots repository to your local computer:
+
