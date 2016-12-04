@@ -1,4 +1,4 @@
-Funbots is just for fun.  It is designed as a middle school science / engineering faire project. 
+Funbots is just for fun.  It is designed as a middle school science / engineering fair project. 
 
 ### Grand rules
  * No real names in the repository or wiki! Use only GitHub names.
