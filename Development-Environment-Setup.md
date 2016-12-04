@@ -5,6 +5,6 @@ Git is the software utility GitHub (and many other repositories) uses. Use [this
 
 After installed git, you should be able to run the commandline
 
-`$ git version`
+> $ git version
 
-`git version 2.9.3 (Apple Git-75)`
+> git version 2.9.3 (Apple Git-75)
