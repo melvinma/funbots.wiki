@@ -9,5 +9,8 @@ After installed git, you should be able to run the command line
 
 > git version 2.9.3 (Apple Git-75)
 
-Now you could download the funbots repository to your local computer:
+Now you could download the funbots repository to your local computer. First, create your working directory, such as ~/git/funbots, cd to that directory and do:
+
+> git clone https://<your user id>@github.com/melvinma/funbots.git funbots
+
 
