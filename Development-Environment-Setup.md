@@ -1,4 +1,4 @@
-### Install Use Git
+### Install Git
 GitHub is the source code repository for us. When we create a piece of code, we could "commit" the code into this repository. Other people will be able to "get" this by updating the code from the repository.
 
 Git is the software utility GitHub (and many other repositories) uses. Use [this link](https://git-scm.com/downloads) to download and install git.
@@ -15,4 +15,18 @@ Now you could download the funbots repository to your local computer. First, cre
 
 Now, you should be able to see ~/git/funbots/funbots.
 
+### Use Git
+You should be able to simply use the following commands (there are many more if you have time to learn):
+
+> git pull origin master ## get the latest code from source.
+
+> git status . ## check the status of the files
+
+> git add <file> ## add a file to the staging area
+
+> git rm <file> ## remove a file from the staging area
+
+> git commit -m "<message>" ## commit a change to the local repository
+
+> git push orgin master ## push the changes to the GitHub, now your friends could see them
 
