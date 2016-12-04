@@ -13,4 +13,6 @@ Now you could download the funbots repository to your local computer. First, cre
 
 > git clone https://<your user id>@github.com/melvinma/funbots.git funbots
 
+Now, you should be able to see ~/git/funbots/funbots.
+
 
