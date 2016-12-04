@@ -30,3 +30,7 @@ You should be able to simply use the following commands (there are many more if 
 
 > git push orgin master ## push the changes to the GitHub, now your friends could see them
 
+### Install PyDev
+Install Python development environment using [this link](http://www.pydev.org/manual_101_install.html)
+
+After this installation, you should be able to start development.
