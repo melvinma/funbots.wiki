@@ -33,7 +33,10 @@ You should be able to simply use the following commands (there are many more if 
 ### Install Python Editor (IDE): Atom
 [Here](https://www.youtube.com/watch?v=uve1tjVIQ6c) is a good video about the installation. Just install Atom, enable autosave, then install atom-runner package. For mac, we need to do this one additional step in the configuration:
 
- >   runner: 
 
- >     python: "/usr/local/bin/python3" 
- 
+>  'runner':`
+
+>    'scopes':
+
+>       python: "python3"
+
