@@ -34,9 +34,9 @@ You should be able to simply use the following commands (there are many more if 
 [Here](https://www.youtube.com/watch?v=uve1tjVIQ6c) is a good video about the installation. Just install Atom, enable autosave, then install atom-runner package. For mac, we need to do this one additional step in the configuration:
 
 
->  'runner':
+>    'runner':
 
->    'scopes':
+>      'scopes':
 
->       python: "python3"
+>        python: "python3"
 
