@@ -12,7 +12,7 @@ Initially, funbots is designed as a Baymax (from Big Hero 6 movie) character tha
 
 ### Technologies Used
  * Raspberry Pi + Camera + Button + speaker + (potentially) microphone  + (potentially) infra-red sensors
- * Raspbian OS
+ * Rasbian OS
  * Python 3
  * Google Web Services (Vision and potentially Speech Recognition)
 
