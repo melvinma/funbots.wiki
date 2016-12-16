@@ -1,8 +1,8 @@
 Funbots is just for fun.  It is designed as a middle school science / engineering fair project. 
 
-### Grand rules
- * No real names in the repository or wiki! Use only GitHub names.
- * No personal information (name, address, userid, passwords etc) in the repository or wiki
+### Grand Rules
+ * **No real names** in the repository or wiki! Use only GitHub names.
+ * **No personal information (name, address, userid, passwords etc)** in the repository or wiki
 
 ### Funbots Overview 
 Initially, funbots is designed as a Baymax (from Big Hero 6 movie) character that could,
