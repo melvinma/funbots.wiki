@@ -7,6 +7,7 @@ Raspberry Pi List:
   4. Monitor (or TV) with HDMI connector 
   5. HDMI cable
   6. Keyboard : USB keyboard or Wireless keyboard with USB connector
+  7. Power to Raspberry Pi
 
 List of Project Specific Needs:
   1. camera : ($29.95 https://www.sparkfun.com/products/14028)
