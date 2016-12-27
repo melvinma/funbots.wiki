@@ -1,10 +1,19 @@
 ### List of hardwares
 
-1. Raspberry Pi (Model A+, B+, Pi 2 or 3) <each person>
-2. USB WiFi Adapter to connect Raspberry Pi to Wifi Network <each person>
-3. Monitor (or TV) with HDMI connector 
-4. HDMI cable
-5. Keyboard : USB keyboard or Wireless keyboard with USB connector
+Raspberry Pi List:
+1. Raspberry Pi (Model A+, B+, Pi 2 or 3)
+2. MicroSD card
+3. USB WiFi Adapter to connect Raspberry Pi to Wifi Network (https://www.sparkfun.com/products/13677)
+4. Monitor (or TV) with HDMI connector 
+5. HDMI cable
+6. Keyboard : USB keyboard or Wireless keyboard with USB connector
+
+List of Project Specific Needs:
+1. camera : ($29.95 https://www.sparkfun.com/products/14028)
+2. speaker: use headphone jack... or possibly USB
+3. motor: (? $23.95 https://www.sparkfun.com/products/13656)
+4. button: (to trigger the camera) 
+
  
 
 ### Raspbian OS Installation
