@@ -1,7 +1,11 @@
 ### List of hardwares
 
-1. Raspberry Pi (Model A+, B+, Pi 2 or 3) for each person
-2. 
+1. Raspberry Pi (Model A+, B+, Pi 2 or 3) <each person>
+2. USB WiFi Adapter to connect Raspberry Pi to Wifi Network <each person>
+3. Monitor (or TV) with HDMI connector 
+4. HDMI cable
+5. Keyboard : USB keyboard or Wireless keyboard with USB connector
+ 
 
 ### Raspbian OS Installation
 
