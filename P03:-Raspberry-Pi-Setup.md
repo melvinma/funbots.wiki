@@ -1,18 +1,18 @@
 ### List of hardwares
 
 Raspberry Pi List:
-1. Raspberry Pi (Model A+, B+, Pi 2 or 3)
-2. MicroSD card
-3. USB WiFi Adapter to connect Raspberry Pi to Wifi Network (https://www.sparkfun.com/products/13677)
-4. Monitor (or TV) with HDMI connector 
-5. HDMI cable
-6. Keyboard : USB keyboard or Wireless keyboard with USB connector
+  1. Raspberry Pi (Model A+, B+, Pi 2 or 3)
+  2. MicroSD card
+  3. USB WiFi Adapter to connect Raspberry Pi to Wifi Network (https://www.sparkfun.com/products/13677)
+  4. Monitor (or TV) with HDMI connector 
+  5. HDMI cable
+  6. Keyboard : USB keyboard or Wireless keyboard with USB connector
 
 List of Project Specific Needs:
-1. camera : ($29.95 https://www.sparkfun.com/products/14028)
-2. speaker: use headphone jack... or possibly USB
-3. motor: (? $23.95 https://www.sparkfun.com/products/13656)
-4. button: (to trigger the camera) 
+  1. camera : ($29.95 https://www.sparkfun.com/products/14028)
+  2. speaker: use headphone jack... or possibly USB
+  3. motor: (? $23.95 https://www.sparkfun.com/products/13656)
+  4. button: (to trigger the camera) 
 
  
 
@@ -20,12 +20,12 @@ List of Project Specific Needs:
 
 We will only need **one person** install Raspbian OS onto 3 MicroSD card and then all 3 Raspberry Pi will be powered up.
 Here is the Raspbian installation instruction:
-* Download [RASPBIAN JESSIE WITH PIXEL](https://downloads.raspberrypi.org/raspbian_latest)
-* Create Raspbian MicroSD card in MacOS: [Raspbian MicroSD Card](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)  
-* Download and run a Raspberry Pi setup program. This program should include scripts (to be developed) to do:
-  * install and download any additional software: git?, python3?, additional device drivers?, additional softwares?
-  * create funbots workspace and download funbots source code
-* Install additional python packages using pip3  
+  * Download [RASPBIAN JESSIE WITH PIXEL](https://downloads.raspberrypi.org/raspbian_latest)
+  * Create Raspbian MicroSD card in MacOS: [Raspbian MicroSD Card](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)  
+  * Download and run a Raspberry Pi setup program. This program should include scripts (to be developed) to do:
+    * install and download any additional software: git?, python3?, additional device drivers?, additional softwares?
+    * create funbots workspace and download funbots source code
+    * Install additional python packages using pip3  
 
 
 
