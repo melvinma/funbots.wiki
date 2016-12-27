@@ -1,6 +1,6 @@
 ### List of hardwares
 
-1. Raspberry Pi 
+1. Raspberry Pi (Model A+, B+, Pi 2 or 3)
 
 ### Connect to Camera
 
