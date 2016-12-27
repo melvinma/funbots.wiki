@@ -5,9 +5,14 @@
 
 ### Raspbian OS Installation
 
-We will only need one person install Raspbian OS onto 3 MicroSD card and then all 3 Raspberry Pi will be powered up.
+We will only need **one person** install Raspbian OS onto 3 MicroSD card and then all 3 Raspberry Pi will be powered up.
 Here is the Raspbian installation instruction:
+* Download [RASPBIAN JESSIE WITH PIXEL](https://downloads.raspberrypi.org/raspbian_latest)
 * Create Raspbian MicroSD card in MacOS: [Raspbian MicroSD Card](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)  
+* Download and run a Raspberry Pi setup program. This program should include scripts (to be developed) to do:
+  * install and download any additional software: git?, python3?, additional device drivers?, additional softwares?
+  * create funbots workspace and download funbots source code
+* Install additional python packages using pip3  
 
 
 
