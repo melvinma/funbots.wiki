@@ -12,7 +12,7 @@ Raspberry Pi List:
 List of Project Specific Needs:
   1. camera : ($29.95 https://www.sparkfun.com/products/14028)
   2. speaker: use headphone jack... or possibly USB
-  3. motor: (? $23.95 https://www.sparkfun.com/products/13656)
+  3. motor: (torque 0.4 newton-meter $9 https://www.sparkfun.com/products/11884)
   4. button: (to trigger the camera) 
 
  
