@@ -16,4 +16,7 @@ Initially, funbots is designed as a Baymax (from Big Hero 6 movie) character tha
  * Python 3
  * Google Web Services (Vision and potentially Speech Recognition)
 
-
+### Use Cases:
+Hiro comes to Baymax and he clicks on the button on Baymax's chest.
+Baymax will take a picture of Hiro. Depending on the emotion of Hiro, Baymax will do one of the following:
+ -  :  
