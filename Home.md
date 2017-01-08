@@ -19,4 +19,7 @@ Initially, funbots is designed as a Baymax (from Big Hero 6 movie) character tha
 ### Use Cases:
 Hiro comes to Baymax and he clicks on the button on Baymax's chest.
 Baymax will take a picture of Hiro. Depending on the emotion of Hiro, Baymax will do one of the following:
- -  :  
+ -  anger: "Take a deep breath, <sound effect>"
+ -  sorrow: "Turn that frown up side down and have a Lollipop", turn the arm with the lollipop, wait for 10 seconds,  and turn the arm back.
+ -  joy: "You are happy, Have a lollipop", turn the arm with the lollipop, wait for 10 seconds,  and turn the arm back.
+ -  surprise: "Surprise"
