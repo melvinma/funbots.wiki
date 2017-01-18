@@ -25,7 +25,6 @@ Here is the Raspbian installation instruction:
   * Create OS installation microSD card
   * Start the OS installation on the Raspberry Pi
   * Setup Wifi on the Raspberry Pi following [this document](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
-  * Install GIT
   * We will install Python 3.5 (because the NOOBS has only 3.4) and a lot of dependencies. [Here](https://github.com/melvinma/funbots/blob/master/src/python-src/install-python3.5.txt) is the details
 
 
