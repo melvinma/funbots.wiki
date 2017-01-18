@@ -26,10 +26,7 @@ Here is the Raspbian installation instruction:
   * Start the OS installation on the Raspberry Pi
   * Setup Wifi on the Raspberry Pi following [this document](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
   * Install GIT
-  * Download and run a Raspberry Pi setup program. This program should include scripts (to be developed) to do:
-    * install and download any additional software: git?, python3?, additional device drivers?, additional softwares?
-    * create funbots workspace and download funbots source code
-    * Install additional python packages using pip3  
+  * We will install Python 3.5 (because the NOOBS has only 3.4) and a lot of dependencies. [Here](https://github.com/melvinma/funbots/blob/master/src/python-src/install-python3.5.txt) is the details
 
 
 
