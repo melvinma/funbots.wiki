@@ -35,11 +35,17 @@ Installation: https://thepihut.com/blogs/raspberry-pi-tutorials/16021420-how-to-
 Software setup and using Python: https://www.raspberrypi.org/documentation/usage/camera/python/README.md 
 
 ### Connect to Click button
+Follow instruction [here](https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/robot/buttons_and_switches/).
 
 ### Connect to Speaker
+Typical 3.5mm speaker connection.
+set the default output to that: 
+>    amixer cset numid=3 1
+
+1: headphone jack
+2:  HDMI 
 
 ### Connect to Motors
 
-### Installing Raspbian
-
 ### Install Runtime funbots onto the Raspberry Pi
+Directly using git (already installed with OS) to clone the funbots git repository.
