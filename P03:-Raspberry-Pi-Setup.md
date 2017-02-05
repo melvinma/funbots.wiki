@@ -49,6 +49,7 @@ set the default output to that:
 Reference: https://www.raspberrypi.org/documentation/configuration/audio-config.md
 
 ### Connect to Motors
+reference: http://razzpisampler.oreilly.com/ch05.html
 
 ### Install Runtime funbots onto the Raspberry Pi
 Directly using git (already installed with OS) to clone the funbots git repository.
