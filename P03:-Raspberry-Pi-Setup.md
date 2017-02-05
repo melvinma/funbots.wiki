@@ -31,6 +31,7 @@ Here is the Raspbian installation instruction:
 
 ### Connect to Camera
 Installation: https://thepihut.com/blogs/raspberry-pi-tutorials/16021420-how-to-install-use-the-raspberry-pi-camera
+
 Software setup and using Python: https://www.raspberrypi.org/documentation/usage/camera/python/README.md 
 
 ### Connect to Click button
