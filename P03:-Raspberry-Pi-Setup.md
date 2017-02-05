@@ -43,7 +43,10 @@ set the default output to that:
 >    amixer cset numid=3 1
 
 1: headphone jack
+
 2:  HDMI 
+
+Reference: https://www.raspberrypi.org/documentation/configuration/audio-config.md
 
 ### Connect to Motors
 
